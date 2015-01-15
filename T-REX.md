@@ -11,6 +11,7 @@ The Health Hack Weekend will be on the 5th Floor. Please be respectful of other 
 ### T-REX Hours
 
 Monday - Saturday: 7 am - 10:45 pm
+
 Sunday: 7 am - 4:45 pm
 
 
