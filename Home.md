@@ -1,6 +1,7 @@
 Welcome to the Health Hack Weekend wiki!  
 
 Hashtag for the weekend is #HealthHackSTL
+
 Follow @OpenDataSTL for updates
 
 This will be where we post general information related to the hack weekend.  You can also create a new wiki page for your team or project to help keep track of ideas, resources, etc.
