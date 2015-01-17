@@ -1,0 +1,3 @@
+Self-tracker which doesn't have any sort of API or SDK to get the data off the tracker.  Heart rate monitors, however, actually follow a standard bluetooth protocol.  Are there other devices that follow these standard protocols to create an open health environment?  At the moment, there isn't a way to anonymously share tracker information from a bunch of different devices in one place.
+
+Protocols are out there - there just isn't something focused on collecting information in a generalized way.
