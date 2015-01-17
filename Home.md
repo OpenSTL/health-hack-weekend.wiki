@@ -18,6 +18,7 @@ If you missed project pitches Friday evening, never fear! We took notes. You can
 + [Cold Weather Illness](https://github.com/OpenDataSTL/health-hack-weekend/wiki/Cold-Weather-Illness)
 + [STI Communication](https://github.com/OpenDataSTL/health-hack-weekend/wiki/Disease-Investigation-(STI-STD))
 + [Flu Shot Finder](https://github.com/OpenDataSTL/health-hack-weekend/wiki/Flu-Shot-Finder)
++ [Condom Distribution](https://github.com/OpenDataSTL/health-hack-weekend/wiki/Condom-Distribution)
 + [Food/Health Inspection Communication](https://github.com/OpenDataSTL/health-hack-weekend/wiki/Health-Violation-Inspection-Data)
 + [Quantified Self Tracker Tools](https://github.com/OpenDataSTL/health-hack-weekend/wiki/Quantified-Self)
 + [Pedestrian & Cyclist Crashes/Advocacy](https://github.com/OpenDataSTL/health-hack-weekend/wiki/Trailnet-Pedestrian-Cyclists)
