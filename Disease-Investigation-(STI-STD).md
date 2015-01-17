@@ -20,3 +20,14 @@ Could you tell a story about the best interaction you've had?  Best is actually 
 
 Interaction:  Introduce myself, could we talk a little bit about your visit to provider a little while ago?  And I wait for them to introduce the STI to avoid accidentaly talking to another family member.
 
+Providers/physicians, when they get a positive result, are supposed to contact the Health Dept.  So when they don't, part of our job is to educate them on what the procedure is, what they are supposed to do, etc.  Sometimes it's the medical records folks who are the problem and not the physician - there's a healthy respect for HIPAA, but reporting is something they are also supposed to do.
+
+There is long term medical records storage for each hospital.  Person who is sending it to me is not always the person I need to follow up with.
+
+An app to communicate in a less clinical way.  But why would someone even have this app on their phone in the first place?  That's a good point.  Might put into a campaign, or through medical providers.
+
+Name, phone/cell, etc. are collected already.  But state really controls and houses that data from all over.  Would be nice to see some more in house stuff to identify trends.
+
+An automated text message to say "please contact this office"?  Maybe.  Right now we do it via letter and it's very vague, "there's a medical situation we would like to talk to you about."  We just want to make sure that we send information to the right person.
+
+Data from the provider right now is in a spreadsheet.
