@@ -24,3 +24,5 @@ Strava data is for sale, but it's a problem from an advocacy perspective because
 If you have a wifi hotspot, you can track the number of people going past the hotspot?  But multi-antenna devices would cause data problems, plaster kills signal, etc.
 
 There are devices who can count people biking - STL just hasn't bought any yet b/c they are expensive.
+
+http://www.elasticsearch.org/overview/kibana/
