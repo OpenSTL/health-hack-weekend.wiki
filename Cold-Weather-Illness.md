@@ -1,0 +1,1 @@
+We track cold weather related illnesses and heat related illness.  They are generally homeless individuals.  We want to know if there are enough shelters, etc.  Wondering if there is a certain temperature range where people are more likely to have a cold related illness?
