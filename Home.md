@@ -21,6 +21,7 @@ If you missed project pitches Friday evening, never fear! We took notes. You can
 + [Food/Health Inspection Communication](https://github.com/OpenDataSTL/health-hack-weekend/wiki/Health-Violation-Inspection-Data)
 + [Quantified Self Tracker Tools](https://github.com/OpenDataSTL/health-hack-weekend/wiki/Quantified-Self)
 + [Pedestrian & Cyclist Crashes/Advocacy](https://github.com/OpenDataSTL/health-hack-weekend/wiki/Trailnet-Pedestrian-Cyclists)
++ Creating a connector between ODBC and Lotus Notes (no further explanation, but it would be a big help!)
 
 ### What about the data?
 
