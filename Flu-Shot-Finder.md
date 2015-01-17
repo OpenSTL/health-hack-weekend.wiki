@@ -9,3 +9,5 @@ We would love to know if some place is running low on condoms, because some plac
 Model for flu shot finder: http://chicagoflushots.org/
 
 https://github.com/tkompare/flushots2013
+
+What about this: http://flushot.healthmap.org/
