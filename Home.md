@@ -1,5 +1,7 @@
 ### Welcome to the Health Hack Weekend wiki!  
 
+**JOIN US! There's still time to get involved and we need YOUR talent to make #HealthHackSTL great!**
+
 Hashtag for the weekend is #HealthHackSTL
 
 Follow @OpenDataSTL for updates
