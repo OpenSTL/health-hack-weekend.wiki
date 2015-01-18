@@ -18,6 +18,8 @@ Download the most recent Missouri route data from here: [www.msdis.missouri.edu/
 
 Load route data and crash .csv data into GIS software (for this particular task, I used ESRI ArcMap...I imagine QGIS, which is free/open source, has a way to handle this task as well, but I was familiar with the ArcMap approach).
 
+I found a plugin for QGIS that should be able to handle linear referencing/route events if someone wants to play with it: [https://plugins.qgis.org/plugins/lrs/](https://plugins.qgis.org/plugins/lrs/)
+
 ### Step 3
 
 If using ArcMap, open ArcToolbox --> Linear Referencing --> Make Route Event Layer
