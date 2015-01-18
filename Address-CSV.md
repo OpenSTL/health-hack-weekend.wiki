@@ -1,5 +1,7 @@
 SITE,ZIP CODE,POPULATION,FREQUENCY,DISTRIBUTION TYPE,AGENCY, Address, Lat, Long
+
 """The Midtown Stroll""",63103,AA MSM,Monthly,Outreach,All
+
 """The MLK Stroll""",63113,General,Monthly,Outreach,All
 3644 Natural Bridge Ave,63107,General,Daily,Drop Off,All, 3644 Natural Bridge Ave, 38.661643, -90.218340
 Forest Park/Wells Drive,63110,AA MSM,Monthly,Outreach,All, Wells Drive, 38.633054, -90.286409
