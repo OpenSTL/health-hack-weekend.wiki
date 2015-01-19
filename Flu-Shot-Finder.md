@@ -6,6 +6,11 @@ https://github.com/tkompare/flushots2013
 
 What about this: http://flushot.healthmap.org/
 
+##Data##
+
+Data for the map is stored in a Google Fusion Table located here:
+
+https://www.google.com/fusiontables/DataSource?docid=1hIeLN0EPoaapKdkm1Dl6pnkNV9mOoc_DbPjMiQ_i
 
 ##Team##
 John Kramlich :: [@jkramlich](https://twitter.com/jkramlich) :: [GitHub](https://github.com/johnkramlich)
