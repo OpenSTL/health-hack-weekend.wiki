@@ -12,6 +12,9 @@ Data for the map is stored in a Google Fusion Table located here:
 
 https://www.google.com/fusiontables/DataSource?docid=1hIeLN0EPoaapKdkm1Dl6pnkNV9mOoc_DbPjMiQ_i
 
+The few records that are currently in the data set were geocoded using the free geocoding tool here:
+http://geocoder.us/
+
 ##Team##
 John Kramlich :: [@jkramlich](https://twitter.com/jkramlich) :: [GitHub](https://github.com/johnkramlich)
 
