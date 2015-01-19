@@ -24,3 +24,9 @@ Health Dept does some of the tests, hospitals, federal clinics, etc.  Which hosp
 New incidents of lead poisoning can be helpful to know because sometimes new areas can pop up.  When you find out about a lead poisoned kid, the building division can go in and offer cleanup resources, remediation, etc.
 
 Do you know if the child is new to the neighborhood?  No.  We can check previous years' addresses if a kid has been tested multiple times.
+
+---
+
+There is some python code available in an IPython notebook at https://github.com/snmishra/health-hack-weekend/blob/lead/lead_poisoning . To run this on your own computer, please use [Anaconda](http://continuum.io/downloads).
+
+James Johnson has developed a SQL/VBA application that can be used with MS Access. This code is not available online yet.
