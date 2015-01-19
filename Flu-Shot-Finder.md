@@ -6,6 +6,10 @@ https://github.com/tkompare/flushots2013
 
 What about this: http://flushot.healthmap.org/
 
+##Needs##
+
+Someone to collect and input the data
+
 ##Data##
 
 Data for the map is stored in a Google Fusion Table located here:
@@ -23,6 +27,3 @@ The domain name http://stlouisflushots.org/ was purchased and hosting has been s
 
 The git repo is located here:  https://github.com/johnkramlich/flushots2014_2015
 
-##Needs##
-
-Someone to collect and input the data
