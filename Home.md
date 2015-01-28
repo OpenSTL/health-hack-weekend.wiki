@@ -8,7 +8,8 @@ Follow @OpenDataSTL for updates
 
 ### Project Share & Team Work Meetups
 
-We'll be sharing finished projects **MONDAY at 2:00 PM at T-REX**.
+Project share was on Monday at 2:00 PM at T-REX.  
+[View the presentations on YouTube](http://youtu.be/JagGJ3LRpn8).  
 
 There are also some informal developer work times planned, including 10 am Sunday at Park Ave Coffee downtown (this group may split up or go elsewhere if there are a lot of people.)
 
